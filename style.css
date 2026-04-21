@@ -1,0 +1,38 @@
+body {
+    font-family: sans-serif;
+    margin: 0;
+    background: #f4f4f4;
+    text-align: center;
+}
+
+header {
+    background: #00979d;
+    color: white;
+    padding: 20px;
+}
+
+.contenedor {
+    max-width: 600px;
+    margin: auto;
+    background: white;
+    padding: 20px;
+}
+
+section {
+    margin-bottom: 30px;
+    border-bottom: 1px solid #ddd;
+}
+
+h2 {
+    color: #00979d;
+}
+
+img {
+    width: 80%;
+    border-radius: 10px;
+}
+
+footer {
+    padding: 20px;
+    font-weight: bold;
+}
